@@ -1,0 +1,137 @@
+/* ======= TEMA GESTOR X ======= */
+
+/* Fundo geral da página */
+body {
+    background-color: #393247;
+    /* azul claro suave */
+    color: #1a1a1a;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ======= CORES PERSONALIZADAS ======= */
+
+/* Boxes principal e duas ultimas */
+.bg-primary {
+    background-color: #0e0e0e !important;
+    /* Roxo moderno */
+}
+
+/* Roxo escuro para seções mais sérias */
+.bg-dark {
+    background-color: #432371 !important;
+}
+
+/* Texto branco */
+.text-white {
+    color: #ffffff !important;
+}
+
+/* ======= CABEÇALHO PRINCIPAL ======= */
+
+.container-fluid {
+    background-color: #6c2bd9;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 0;
+    border-bottom: 4px solid #432371;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.container-fluid h1 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+/* ======= ESTILOS DE CONTAINER ======= */
+
+.container {
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Margem entre containers */
+.container+.container {
+    margin-top: 3rem;
+}
+
+/* ======= TÍTULOS ======= */
+
+h1 {
+    text-align: center;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Subtítulos e parágrafos */
+p {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #f8f9fa;
+}
+
+/* ======= LINHAS E COLUNAS ======= */
+
+.row a {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.row a:hover {
+    transform: translateY(-4px);
+    opacity: 0.9;
+    text-decoration: none;
+}
+
+/* ======= BOTÕES ======= */
+
+.btn-light {
+    background-color: #ffffff;
+    color: #6c2bd9;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    padding: 10px 25px;
+}
+
+.btn-light:hover {
+    background-color: #6c2bd9;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+/* ======= RODAPÉ ======= */
+
+footer {
+    background-color: #432371;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    border-top: 4px solid #6c2bd9;
+}
+
+/* ======= IMAGENS ======= */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 80%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ======= EFEITOS DE SUAVIDADE ======= */
+
+* {
+    transition: all 0.3s ease;
+}

@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #f5f6fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333;
+}
+
+/* ====== HEADER ====== */
+header {
+    width: 100%;
+    background-color: rgba(44, 44, 106, 0.85);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    justify-self: start;
+}
+
+.logo h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e7dfdf;
+}
+
+/* Botão Voltar */
+nav {
+    position: absolute;
+    right: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #1efc7d;
+}
+
+/* ====== CONTEÚDO ====== */
+main {
+    margin-top: 130px;
+    margin-bottom: 100px;
+    text-align: center;
+    width: 100%;
+}
+
+h2 {
+    color: #2c2c6a;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* ====== FORMULÁRIO ====== */
+form {
+    background-color: rgba(44, 44, 106, 0.08);
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 15px;
+    text-align: left;
+    color: #101010;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #0c0c0c;
+    box-shadow: 0 0 5px rgba(44, 44, 106, 0.3);
+}
+
+button {
+    background-color: #0b0b0b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #298d37;
+    transform: translateY(-2px);
+}
+
+/* ====== FOOTER ====== */
+footer {
+    width: 100%;
+    background-color: rgba(8, 8, 8, 0.85);
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+    border-top: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-content p {
+    font-size: 1rem;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+}
+
+.social a {
+    color: #1efc7d;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: white;
+    text-decoration: underline;
+}

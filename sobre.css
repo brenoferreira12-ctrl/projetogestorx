@@ -1,0 +1,55 @@
+.header {
+    text-align: center;
+}
+
+body {
+    background-image: url(img/time.jpg);
+    width: 5000;
+    height: 4000;
+    background-repeat: no-repeat;
+    /* evita repetir */
+    background-size: cover;
+    /* faz a imagem preencher a tela */
+    background-position: center;
+    /* centraliza a imagem */
+    height: 100%;
+    text-align: center;
+    color: white;
+}
+
+body {
+    background-color: #0e0d0d;
+    /* 🔹 Mude esta cor para qualquer uma que quiser */
+    color: #f3eeee;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.equipe-container {
+    padding-top: 100px;
+    /* para compensar o menu fixo */
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.card {
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+}

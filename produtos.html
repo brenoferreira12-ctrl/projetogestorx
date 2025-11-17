@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Gestor X</title>
+    <link rel="stylesheet" href="style.produtos.css">
+    <link rel="icon" type="image/png" href="img/logo2.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <header data-bs-theme="dark">
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top shadow-sm">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="index.html">🛒 Gestor X</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-warning fw-bold" href="contatos.html">Contatos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="produtos.html">Produtos</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h2>Cadastro de Produto</h2>
+
+        <form action="#" method="post">
+            <label for="nome">Nome do Produto:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="loja">Loja:</label>
+            <input type="text" id="loja" name="loja" required>
+
+            <label for="tipo">Tipo do Produto:</label>
+            <select id="tipo" name="tipo" required>
+                <option value="">Selecione</option>
+                <option value="fragil">Frágil</option>
+                <option value="digital">Digital</option>
+                <option value="alimentos">Alimentos</option>
+                <option value="moveis">Móveis</option>
+                <option value="roupas">Roupas</option>
+            </select>
+
+            <label for="endereco">Endereço:</label>
+            <input type="text" id="endereco" name="endereco" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx-xxxx" required>
+
+            <button type="submit">Cadastrar Produto</button>
+        </form>
+    </main>
+
+    <footer class="mt-auto text-white-50">
+        <p>
+            Gestor X - Recife PE
+            <a href="https://getbootstrap.com/" class="text-white">Bootstrap</a>,
+            by <a href="https://x.com/mdo" class="text-white"></a>.
+        </p>
+    </footer>
+    </div>
+</body>
+
+</html>
